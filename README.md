@@ -2,7 +2,7 @@
 
 # StoreInspect MCP
 
-StoreInspect MCP gives AI clients access to StoreInspect's Shopify store and contact data through OAuth.
+StoreInspect MCP gives AI clients access to StoreInspect's database of 3M+ Shopify stores and 3.9M+ contacts, 1M+ of them with a verified email, through OAuth.
 
 Search stores by market, traffic, revenue, apps, pixels, themes, ads, or contact availability. You can also enrich known domains, preview matching contacts, and reveal selected contact details after approval.
 
