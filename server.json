@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.storeinspect/mcp",
   "title": "StoreInspect",
-  "description": "Search 3M+ Shopify stores and 3.9M+ contacts by apps, traffic and country. Reveal decision-makers.",
-  "version": "1.0.2",
+  "description": "Search 3M+ Shopify stores and 4M+ contacts by apps, traffic and country. Reveal decision-makers.",
+  "version": "1.0.3",
   "repository": {
     "url": "https://github.com/StoreInspect/storeinspect-mcp",
     "source": "github"
