@@ -22,11 +22,19 @@ For ChatGPT, use the data-only endpoint:
 https://mcp.storeinspect.com/openai
 ```
 
-Both endpoints use OAuth. Never paste StoreInspect API keys into an AI client.
+For Claude, use:
+
+```text
+https://mcp.storeinspect.com/claude
+```
+
+Every endpoint uses OAuth. Never paste StoreInspect API keys into an AI client.
 
 ### Claude
 
-Add a custom connector using `https://mcp.storeinspect.com/mcp`, then sign in to StoreInspect when prompted.
+Open [StoreInspect in the Claude directory](https://claude.ai/directory/connectors/storeinspect), select **Connect** and sign in to StoreInspect.
+
+To add it by hand, add a custom connector using `https://mcp.storeinspect.com/claude`. A Free StoreInspect account is enough.
 
 ### Claude Code
 
@@ -96,7 +104,7 @@ The general MCP endpoint exposes these tools:
 | `create_subscription_link`   | Create a short-lived Stripe-hosted subscription or upgrade link.     |
 | `create_billing_portal_link` | Create a short-lived Stripe-hosted account-management link.          |
 
-Search tools return at most 25 records per call. ChatGPT's `/openai` endpoint excludes the three billing tools.
+Search tools return up to 50 records per call, depending on the endpoint. ChatGPT's `/openai` endpoint excludes the three billing tools.
 
 ## Example prompts
 
@@ -116,7 +124,7 @@ See [examples/prompts.md](examples/prompts.md) for more workflows.
 
 ## Safety and access
 
-- Store and contact tools require an active paid StoreInspect plan.
+- Store and contact tools work with a Free StoreInspect account in every client. Paid plans add more contact credits.
 - Contact previews keep email, phone, and LinkedIn channels masked.
 - `reveal_contacts` requires `confirm_spend_credits: true` and can spend shared StoreInspect contact credits.
 - Billing tools return Stripe-hosted links. A person must confirm any subscription change in Stripe.
