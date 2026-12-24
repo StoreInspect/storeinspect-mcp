@@ -2,7 +2,7 @@
 
 # StoreInspect MCP
 
-StoreInspect MCP gives AI clients access to StoreInspect's database of 3M+ Shopify stores and 4M+ contacts, 1M+ of them with a verified email, through OAuth.
+StoreInspect MCP gives AI clients access to StoreInspect's database of 3M+ Shopify stores and 4M+ contacts, 990K+ of them with a verified email, through OAuth.
 
 Search stores by market, traffic, revenue, apps, pixels, themes, ads, or contact availability. You can also enrich known domains, preview matching contacts, and reveal selected contact details after approval.
 
@@ -56,11 +56,13 @@ codex mcp login storeinspect
 
 ### Cursor
 
+Cursor is now called Grok Build. The install link and the configuration file are the same.
+
 [Add StoreInspect MCP to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=storeinspect&config=eyJ1cmwiOiJodHRwczovL21jcC5zdG9yZWluc3BlY3QuY29tL21jcCJ9)
 
-After installation, open **Cursor Settings > Tools & MCP** and click **Connect** on the StoreInspect row to start OAuth.
+After the install, open **Customize > MCPs** from the sidebar, select StoreInspect, and follow the sign-in prompt.
 
-Or add it manually:
+Or add it to `~/.cursor/mcp.json`:
 
 ```json
 {
